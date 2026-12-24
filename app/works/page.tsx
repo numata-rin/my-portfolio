@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function WorksPage() {
   const activeWorks = works.filter((w) => w.status !== "Planned");
-  const plannedWorks = works.filter((w) => w.status === "Planned");
+  // const plannedWorks = works.filter((w) => w.status === "Planned");
 
   return (
     <div className={styles.container}>
@@ -35,7 +35,7 @@ export default function WorksPage() {
         ))}
       </div>
 
-      {/* 現在制作中 */}
+      {/* 現在制作中 — 一時的に非表示
       {plannedWorks.length > 0 && (
         <div className="fade-in-4">
           <h2 className={styles.sectionTitle}>現在制作中</h2>
@@ -46,6 +46,7 @@ export default function WorksPage() {
           </div>
         </div>
       )}
+      */}
     </div>
   );
 }
